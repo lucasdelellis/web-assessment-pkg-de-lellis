@@ -44,7 +44,9 @@
     "filter": "Filter",
     "home": "Home",
     "new": "Nuovo",
-    "ok": "Ok"
+    "ok": "Ok",
+    "monthlyOverview": "Monthly Income vs Expenses",
+    "noData": "No income or expense data yet"
   },
   "login": {
     "btn": "Sign In",

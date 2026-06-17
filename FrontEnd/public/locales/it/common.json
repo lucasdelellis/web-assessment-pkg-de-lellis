@@ -44,7 +44,9 @@
     "filter": "Filtra",
     "home": "Home",
     "new": "Nuovo",
-    "ok": "Ok"
+    "ok": "Ok",
+    "monthlyOverview": "Entrate vs Uscite mensili",
+    "noData": "Nessun dato di entrata o uscita"
   },
   "login": {
     "btn": "Accedi",
