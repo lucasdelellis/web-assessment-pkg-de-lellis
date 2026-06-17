@@ -20,13 +20,13 @@ const { canUpdateCompany } = require('../rbac/companies');
 exports.login = async (req, res, next) => {
   try {
     const { email, password } = req.body;
-    
+
     // For testing with mock database, accept any credentials
     // In production, you would validate against the database
     if (!email || !password) {
       return next(BadRequest('Email and password required'));
     }
-    
+
     // Create a mock user object for testing
     const mockUser = {
       _id: '1',
@@ -39,7 +39,7 @@ exports.login = async (req, res, next) => {
       phone: '+1234567890',
       active: true,
       deleted: false,
-      response: function() {
+      response: function () {
         return {
           id: this._id,
           email: this.email,
@@ -52,10 +52,10 @@ exports.login = async (req, res, next) => {
         };
       }
     };
-    
+
     // Generate tokens
     await generateToken(res, mockUser);
-    
+
     return next(SendData(mockUser.response()));
   } catch (e) {
     return next(ServerError(e));
@@ -77,7 +77,7 @@ exports.check = async (req, res, next) => {
       phone: '+1234567890',
       active: true,
       deleted: false,
-      response: function() {
+      response: function () {
         return {
           id: this._id,
           email: this.email,
@@ -100,8 +100,8 @@ exports.checkIfEmailExists = async ({ params: { email } }, res, next) => {
   try {
     // Mock response - always return that email exists for test account
     if (email === 'test@meblabs.com') {
-      const response = { 
-        message: 'Email exists!', 
+      const response = {
+        message: 'Email exists!',
         id: '1',
         email: email
       };
@@ -128,7 +128,7 @@ exports.register = async (req, res, next) => {
     if (req.body.lang && !langs.includes(req.body.lang)) {
       req.body.lang = defaultLang;
     }
-    
+
     // Mock registration - always succeed
     const mockUser = {
       _id: '2',
@@ -141,7 +141,7 @@ exports.register = async (req, res, next) => {
       phone: req.body.phone || '',
       active: true,
       deleted: false,
-      response: function() {
+      response: function () {
         return {
           id: this._id,
           email: this.email,
@@ -154,9 +154,9 @@ exports.register = async (req, res, next) => {
         };
       }
     };
-    
+
     await generateToken(res, mockUser);
-    
+
     return next(SendData(mockUser.response()));
   } catch (e) {
     return next(ServerError(e));
@@ -170,7 +170,7 @@ exports.invite = async ({ body }, { locals: { user } }, next) => {
       _id: '3',
       email: body.email,
       name: body.name || 'Invited User',
-      response: function() {
+      response: function () {
         return {
           id: this._id,
           email: this.email,
@@ -191,7 +191,7 @@ exports.refreshToken = async (req, res, next) => {
       _id: '1',
       email: 'test@meblabs.com',
       name: 'Test User',
-      response: function() {
+      response: function () {
         return {
           id: this._id,
           email: this.email,

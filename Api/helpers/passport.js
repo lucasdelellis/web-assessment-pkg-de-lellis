@@ -1,4 +1,4 @@
-require('dotenv').config();  // ADD THIS LINE AT THE VERY TOP
+require('dotenv').config(); // ADD THIS LINE AT THE VERY TOP
 
 const { Strategy: LocalStrategy } = require('passport-local');
 const { Strategy: JwtStrategy } = require('passport-jwt');
