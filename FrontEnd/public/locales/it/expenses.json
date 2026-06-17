@@ -1,0 +1,9 @@
+{
+  "title": "Spese",
+  "newExpense": "Nuova spesa",
+  "editExpense": "Modifica spesa",
+  "description": "Descrizione",
+  "category": "Categoria",
+  "amount": "Importo",
+  "noExpenses": "Nessuna spesa presente"
+}

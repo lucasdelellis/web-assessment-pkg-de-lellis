@@ -29,7 +29,7 @@ exports.login = async (req, res, next) => {
 
     // Create a mock user object for testing
     const mockUser = {
-      _id: '1',
+      _id: '000000000000000000000001',
       email: email,
       name: 'Test User',
       lastname: 'User',
@@ -67,7 +67,7 @@ exports.check = async (req, res, next) => {
   try {
     // Return mock user data for testing
     const mockData = {
-      _id: '1',
+      _id: '000000000000000000000001',
       email: 'test@meblabs.com',
       name: 'Test User',
       lastname: 'User',
@@ -131,7 +131,7 @@ exports.register = async (req, res, next) => {
 
     // Mock registration - always succeed
     const mockUser = {
-      _id: '2',
+      _id: '000000000000000000000002',
       email: req.body.email,
       name: req.body.name || 'New User',
       lastname: req.body.lastname || '',
@@ -167,7 +167,7 @@ exports.invite = async ({ body }, { locals: { user } }, next) => {
   try {
     // Mock invite - always succeed
     const newUser = {
-      _id: '3',
+      _id: '000000000000000000000003',
       email: body.email,
       name: body.name || 'Invited User',
       response: function () {
@@ -188,7 +188,7 @@ exports.refreshToken = async (req, res, next) => {
   try {
     // Mock refresh token
     const mockUser = {
-      _id: '1',
+      _id: '000000000000000000000001',
       email: 'test@meblabs.com',
       name: 'Test User',
       response: function () {

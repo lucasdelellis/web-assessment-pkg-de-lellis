@@ -1,0 +1,9 @@
+{
+  "title": "Expenses",
+  "newExpense": "New expense",
+  "editExpense": "Edit expense",
+  "description": "Description",
+  "category": "Category",
+  "amount": "Amount",
+  "noExpenses": "No expenses yet"
+}
