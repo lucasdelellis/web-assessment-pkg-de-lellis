@@ -2,7 +2,7 @@ import { useState, createContext, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faHome, faReceipt } from '@fortawesome/free-solid-svg-icons';
+import { faHome, faReceipt, faMoneyBill } from '@fortawesome/free-solid-svg-icons';
 
 import useLocalStorage from '../hooks/core/useLocalStorage';
 
@@ -14,7 +14,8 @@ export default AppContext;
 
 const MacroMenu = {
   Home: 1,
-  Expenses: 2
+  Expenses: 2,
+  Incomes: 3
 };
 
 export const AppProvider = props => {
@@ -41,6 +42,12 @@ export const AppProvider = props => {
         label: <Link to="/expenses">{t('expenses:title')}</Link>,
         key: 'expenses',
         icon: <FontAwesomeIcon icon={faReceipt} />,
+        authorizedRoles: ['admin', 'designer', 'manufacturer', 'owner']
+      },
+      {
+        label: <Link to="/incomes">{t('incomes:title')}</Link>,
+        key: 'incomes',
+        icon: <FontAwesomeIcon icon={faMoneyBill} />,
         authorizedRoles: ['admin', 'designer', 'manufacturer', 'owner']
       }
     ]

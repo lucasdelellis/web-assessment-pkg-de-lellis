@@ -17,5 +17,11 @@
     "read:any": ["*"],
     "update:any": ["*"],
     "delete:any": ["*"]
+  },
+  "incomes": {
+    "create:any": ["*"],
+    "read:any": ["*"],
+    "update:any": ["*"],
+    "delete:any": ["*"]
   }
 }

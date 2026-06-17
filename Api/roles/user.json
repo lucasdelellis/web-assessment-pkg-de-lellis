@@ -11,5 +11,11 @@
     "read:own": ["*"],
     "update:own": ["*"],
     "delete:own": ["*"]
+  },
+  "incomes": {
+    "create:own": ["*"],
+    "read:own": ["*"],
+    "update:own": ["*"],
+    "delete:own": ["*"]
   }
 }

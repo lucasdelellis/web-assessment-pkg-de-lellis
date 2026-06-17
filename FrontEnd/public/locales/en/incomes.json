@@ -1,0 +1,9 @@
+{
+  "title": "Incomes",
+  "newIncome": "New income",
+  "editIncome": "Edit income",
+  "description": "Description",
+  "category": "Category",
+  "amount": "Amount",
+  "noIncomes": "No incomes yet"
+}

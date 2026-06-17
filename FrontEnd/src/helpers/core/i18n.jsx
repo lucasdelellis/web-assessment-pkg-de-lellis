@@ -26,7 +26,7 @@ i18n
     debug: import.meta.env.VITE_ENV === 'dev',
     supportedLngs: allowedLanguages,
     defaultNS: 'common',
-    ns: ['common', 'core', 'expenses']
+    ns: ['common', 'core', 'expenses', 'incomes']
   });
 
 i18n.on('languageChanged', lng => dayjs.locale(lng));

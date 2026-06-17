@@ -13,6 +13,7 @@ import Login from '../components/core/user/Login';
 import ChangePassword from '../components/core/user/ChangePassword';
 import Home from './Home';
 import Expenses from './Expenses';
+import Incomes from './Incomes';
 
 import AuthRoute from '../components/routes/AuthRoute';
 import GuestRoute from '../components/routes/GuestRoute';
@@ -42,7 +43,8 @@ const Index = () => {
       ),
       children: [
         { path: '/', index: true, element: <Home /> },
-        { path: 'expenses', element: <Expenses /> }
+        { path: 'expenses', element: <Expenses /> },
+        { path: 'incomes', element: <Incomes /> }
       ]
     },
     {
